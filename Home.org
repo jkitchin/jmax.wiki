@@ -1,2 +1,2 @@
 Welcome to the jmax wiki!
-See [[./jmax.org][the jmax manual]] for most information about jmax.
+See [[https://github.com/jkitchin/jmax/blob/master/jmax.org][the jmax manual]] for most information about jmax.
